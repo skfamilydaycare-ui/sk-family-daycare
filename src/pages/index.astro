@@ -1,0 +1,296 @@
+astro
+
+---
+const title = "S&K Home Family Day Care";
+---
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta
+name="description"
+content="S&K Home Family Day Care — a safe, caring and nurturing environment for children."
+/>
+</head>
+
+<body>
+<header>
+<nav>
+<div class="logo">S&K Home Family Day Care</div>
+<div class="links">
+<a href="#about">About Us</a>
+<a href="#programs">Programs</a>
+<a href="#tuition">Tuition</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero">
+<div>
+<p class="welcome">WELCOME TO S&K</p>
+<h1>A Safe, Caring Place<br />for Little Ones to Grow</h1>
+<p class="intro">
+We provide a warm, nurturing home daycare environment where
+children can learn, play, explore, and build meaningful
+friendships.
+</p>
+<a class="button" href="#contact">Schedule a Visit</a>
+</div>
+</section>
+
+<section id="about" class="section">
+<p class="label">ABOUT US</p>
+<h2>Where children feel at home</h2>
+<p>
+At S&K Home Family Day Care, we believe young children learn best
+through play, exploration, and caring relationships. Our goal is to
+create a safe and welcoming environment where every child feels
+comfortable, loved, and supported.
+</p>
+</section>
+
+<section id="programs" class="section light">
+<p class="label">OUR PROGRAMS</p>
+<h2>Learning through everyday experiences</h2>
+
+<div class="cards">
+<div class="card">
+<h3>🎨 Creative Play</h3>
+<p>Arts, crafts, music, and hands-on activities for little learners.</p>
+</div>
+
+<div class="card">
+<h3>📚 Early Learning</h3>
+<p>Age-appropriate activities focusing on ABCs, numbers, language, and books.</p>
+</div>
+
+<div class="card">
+<h3>🌱 Explore & Grow</h3>
+<p>Sensory play, movement, outdoor activities, and opportunities to explore.</p>
+</div>
+</div>
+</section>
+
+<section id="tuition" class="section">
+<p class="label">TUITION</p>
+<h2>Simple and flexible options</h2>
+<p>
+We offer full-time and part-time childcare options. Please contact
+us for current availability and tuition information.
+</p>
+<a class="button" href="#contact">Ask About Tuition</a>
+</section>
+
+<section class="section light">
+<p class="label">OUR DAY</p>
+<h2>A day filled with learning and fun</h2>
+
+<div class="schedule">
+<div><strong>8:30 AM</strong><span>Arrival & Free Play</span></div>
+<div><strong>Morning</strong><span>Circle Time & Activities</span></div>
+<div><strong>Noon</strong><span>Lunch & Rest</span></div>
+<div><strong>Afternoon</strong><span>Creative & Sensory Play</span></div>
+<div><strong>6:00 PM</strong><span>Daycare Closes</span></div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<p class="label">CONTACT US</p>
+<h2>We would love to meet your family</h2>
+<p>Contact us to schedule a visit or ask about enrollment.</p>
+
+<a class="button" href="mailto:skfamilydaycare@gmail.com">
+Email Us
+</a>
+</section>
+</main>
+
+<footer>
+<p>© {new Date().getFullYear()} S&K Home Family Day Care</p>
+</footer>
+</body>
+</html>
+
+<style>
+:global(*) {
+box-sizing: border-box;
+}
+
+:global(body) {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+color: #333;
+background: #fff;
+line-height: 1.6;
+}
+
+header {
+background: white;
+border-bottom: 1px solid #eee;
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+nav {
+max-width: 1100px;
+margin: auto;
+padding: 18px 24px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 20px;
+}
+
+.logo {
+font-size: 20px;
+font-weight: bold;
+}
+
+.links {
+display: flex;
+gap: 22px;
+}
+
+.links a {
+color: #333;
+text-decoration: none;
+font-size: 14px;
+}
+
+.hero {
+min-height: 650px;
+display: flex;
+align-items: center;
+background: #f5f1ea;
+padding: 80px 24px;
+}
+
+.hero > div {
+max-width: 1100px;
+width: 100%;
+margin: auto;
+}
+
+.welcome,
+.label {
+font-size: 13px;
+font-weight: bold;
+letter-spacing: 2px;
+margin-bottom: 12px;
+}
+
+h1 {
+font-size: clamp(42px, 7vw, 72px);
+line-height: 1.08;
+max-width: 800px;
+margin: 0 0 25px;
+}
+
+h2 {
+font-size: clamp(30px, 5vw, 46px);
+line-height: 1.15;
+margin: 0 0 20px;
+}
+
+.intro {
+max-width: 650px;
+font-size: 18px;
+margin-bottom: 30px;
+}
+
+.button {
+display: inline-block;
+padding: 13px 24px;
+background: #333;
+color: white;
+text-decoration: none;
+border-radius: 6px;
+font-weight: bold;
+}
+
+.section {
+max-width: 1100px;
+margin: auto;
+padding: 90px 24px;
+}
+
+.section > p:not(.label) {
+max-width: 700px;
+font-size: 17px;
+}
+
+.light {
+max-width: none;
+background: #f8f8f8;
+padding-left: max(24px, calc((100% - 1100px) / 2));
+padding-right: max(24px, calc((100% - 1100px) / 2));
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin-top: 35px;
+}
+
+.card {
+background: white;
+padding: 30px;
+border-radius: 12px;
+}
+
+.card h3 {
+margin-top: 0;
+font-size: 20px;
+}
+
+.schedule {
+max-width: 700px;
+margin-top: 30px;
+}
+
+.schedule div {
+display: flex;
+justify-content: space-between;
+gap: 20px;
+padding: 16px 0;
+border-bottom: 1px solid #ddd;
+}
+
+.contact {
+text-align: center;
+padding: 100px 24px;
+background: #f5f1ea;
+}
+
+footer {
+text-align: center;
+padding: 25px;
+font-size: 13px;
+}
+
+@media (max-width: 700px) {
+nav {
+flex-direction: column;
+}
+
+.links {
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.cards {
+grid-template-columns: 1fr;
+}
+
+.hero {
+min-height: 550px;
+}
+}
+</style>
